@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { KartaUdhetimi } from "@/components/KartaUdhetimi";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth";
@@ -33,7 +34,7 @@ export default async function Home() {
       <main>
         <h1>RideShare</h1>
         <p role="alert">Nuk u lidhëm me databazën. Provo përsëri.</p>
-        <a className="action" href="/">Provo përsëri</a>
+        <Link className="action" href="/">Provo përsëri</Link>
       </main>
     );
   }

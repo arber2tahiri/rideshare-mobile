@@ -7,12 +7,13 @@ import { useSession } from "next-auth/react";
 export function KerkesaButoni({ id, vende }: { id: string; vende: number }) {
   const router = useRouter();
   const { data: session } = useSession();
-  const [online, setOnline] = useState(true);
+  const [online, setOnline] = useState(() =>
+    typeof navigator !== "undefined" ? navigator.onLine : true
+  );
   const [mesazhi, setMesazhi] = useState("");
   const [dukeDerguar, setDukeDerguar] = useState(false);
 
   useEffect(() => {
-    setOnline(typeof navigator !== "undefined" ? navigator.onLine : true);
     function onOnline() {
       setOnline(true);
     }

@@ -19,11 +19,10 @@ export async function GET(
     );
   }
 
-  const login =
-    (session.user as { login?: string }).login ?? session.user.name ?? "";
+  const login = (session.user as { login?: string }).login?.trim() ?? "";
   if (!login) {
     return NextResponse.json(
-      { gabim: "Nuk mund të identifikohemi." },
+      { gabim: "Nuk mund të identifikohemi nga sesioni." },
       { status: 400 }
     );
   }

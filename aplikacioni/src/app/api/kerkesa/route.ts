@@ -13,10 +13,13 @@ export async function POST(req: Request) {
   }
 
   const udhetariLogin =
-    (session.user as { login?: string }).login ?? session.user.name ?? "";
+    (session.user as { login?: string }).login?.trim() ?? "";
 
   if (!udhetariLogin) {
-    return NextResponse.json({ gabim: "Nuk mund të identifikohemi." }, { status: 400 });
+    return NextResponse.json(
+      { gabim: "Nuk mund të identifikohemi nga sesioni." },
+      { status: 400 }
+    );
   }
 
   const body = await req.json().catch(() => null);
