@@ -1,13 +1,13 @@
 # Java 7 · Provo, korrigjo dhe shpjego RideShare-in
 
-Projekti: https://github.com/Mendritbajrami-cmd/rideshare-mobile
+Projekti: https://github.com/arber2tahiri/rideshare-mobile
 
 ## Rasti im
 
 Rasti 3 · Klikim apo rezervim
 
-Kodi personal i rastit: P7-684
-GitHub: Mendritbajrami-cmd
+Kodi personal i rastit: P7-785
+GitHub: arber2tahiri
 
 Skenari: udhëtari klikon "Kërko vend" te një udhëtim me vende të lira dhe lexon
 mesazhin që shfaqet te faqja e kërkesës. Duhet të kuptohet se tregohet simulimi
@@ -86,8 +86,8 @@ lidhje kthimi te lista, faqja është vend i vrarë. Mbetet për korrigjim tjet�
 
 ## Versionet
 
-Para: https://github.com/Mendritbajrami-cmd/rideshare-mobile/commit/be84e26fc38df8f561182efe62c8aa53455d595d
-Pas: https://github.com/Mendritbajrami-cmd/rideshare-mobile/commit/4a87b9823408c1f02a1ecee28d7b8414d602265d
+Para: https://github.com/arber2tahiri/rideshare-mobile/commit/e1c5564b68b98d1c8e3e777db2d5a9c1a2237ab6
+Pas: https://github.com/arber2tahiri/rideshare-mobile/commit/b394ad9602e5b91d5084e05c973b58bf33a1d000
 
 ## Ndryshimi i ri
 
